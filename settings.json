@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "minecraft-Tagj.aternos.me",
+    "port": 34004,
     "version": "",
     "try-creative": false
   },
